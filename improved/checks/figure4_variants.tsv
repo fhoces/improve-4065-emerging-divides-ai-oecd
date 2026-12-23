@@ -1,0 +1,17 @@
+quartiles	regions used	group	values	within 0.15 points	within 0.5 points	mean gap	largest gap
+exclusive	strict	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict	regions and sectors	72	30	46	0.982	18.33
+exclusive	strict+single	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+single	regions and sectors	72	29	40	1.157	18.33
+exclusive	strict+norway	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+norway	regions and sectors	72	61	68	0.181	6.87
+exclusive	strict+single+norway	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+single+norway	regions and sectors	72	46	59	0.416	6.87
+inclusive	strict	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict	regions and sectors	72	27	42	1.182	18.33
+inclusive	strict+single	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+single	regions and sectors	72	29	41	1.228	18.33
+inclusive	strict+norway	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+norway	regions and sectors	72	56	63	0.317	7.06
+inclusive	strict+single+norway	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+single+norway	regions and sectors	72	44	58	0.403	4.74

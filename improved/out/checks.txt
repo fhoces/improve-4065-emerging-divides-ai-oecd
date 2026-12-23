@@ -1,0 +1,70 @@
+Checks of 23 December 2026. Computed = our calculation on table cells. Looked up = one cell of a published table, no calculation.
+
+1. Main output (match rule: within 4 percent)
+output	kind	paper	value	difference	within 4 percent	rounds to the paper	countries
+EU27 2024	computed	13.5	13.475	-0.2%	yes	yes	27
+EU27 2024	looked up	13.5	13.480	-0.1%	yes	yes	
+EU27 2024	contrast	13.5	14.279	+5.8%	no	no	27
+EU27 2023	computed	8	8.057	+0.7%	yes	yes	27
+OECD 2024	computed	13.9	13.999	+0.7%	yes	no	31
+OECD 2024	computed	13.9	13.925	+0.2%	yes	yes	31
+OECD 2024	computed	13.9	14.279	+2.7%	yes	no	31
+OECD 2024	looked up	13.9	13.999	+0.7%	yes	no	
+OECD 2024	looked up	13.9	14.279	+2.7%	yes	no	
+OECD 2024	contrast	13.9	15.177	+9.2%	no	no	24
+
+2. The two averaging rules against the agencies' own average cells
+OECD rule, archived table: 69 of 69 agree
+EU27 rule: 16 of 16 agree
+OECD rule, table of today: 83 of 83 agree
+
+3. Other numbers of the text: computed 13 of 24 agree, looked up 25 of 29 agree. Those that disagree:
+pdf page	number	paper	ours	agrees (rounds to the paper, or respects its bound)	kind	note
+7, 15	lowest EU country 2021	2	1.38	no	computed	ROU
+7, 15	highest EU country 2021	16	23.89	no	computed	DNK
+7, 15	gap between EU countries 2021, points	14	22.50	no	computed	
+7, 15	lowest OECD country 2021	2	2.61	no	computed	GRC
+7, 15	highest OECD country 2021	16	23.89	no	computed	DNK
+7, 15	gap between OECD countries 2021, points	14	21.27	no	computed	
+7, 15	lowest EU country 2024	4	3.07	no	computed	ROU
+7, 15	gap between EU countries 2024, points	24	24.51	no	computed	
+7, 15	gap between OECD countries 2024, points	24	23.16	no	computed	
+19	FIN 2024, information and communication 	66.7	66.43	no	looked up	above (more than two thirds)
+21	OECD 2024, large firms	39	40.01	no	computed	OECD rule
+21	large over small, OECD 2024	3.3	3.36	no	computed	
+17, 18	Tirol (around) 2024	21	21.83	no	looked up	AT33
+17, 18	Vorarlberg (around) 2024	21	21.83	no	looked up	AT34
+17, 18	Upper Austria (around) 2024	21	21.57	no	looked up	AT31
+
+4. Figure 2: values within 0.05 points of the drawing
+60 of 60
+
+5. Figure 4: values against the drawing, by the two choices the paper leaves open
+quartiles	regions used	group	values	within 0.15 points	within 0.5 points	mean gap	largest gap
+exclusive	strict	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict	regions and sectors	72	30	46	0.982	18.33
+exclusive	strict+single	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+single	regions and sectors	72	29	40	1.157	18.33
+exclusive	strict+norway	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+norway	regions and sectors	72	61	68	0.181	6.87
+exclusive	strict+single+norway	countries, SMEs, large firms	36	31	33	0.182	2.45
+exclusive	strict+single+norway	regions and sectors	72	46	59	0.416	6.87
+inclusive	strict	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict	regions and sectors	72	27	42	1.182	18.33
+inclusive	strict+single	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+single	regions and sectors	72	29	41	1.228	18.33
+inclusive	strict+norway	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+norway	regions and sectors	72	56	63	0.317	7.06
+inclusive	strict+single+norway	countries, SMEs, large firms	36	28	33	0.254	2.90
+inclusive	strict+single+norway	regions and sectors	72	44	58	0.403	4.74
+
+6. Run again from an empty folder with new downloads on the same day: all files in out/ and checks/ identical.
+
+7. Second check, 23 December 2026, by another agent (code/06_second_check.py, results in out/second_check.tsv)
+- Scripts 01, 02, 03 and 05 run again on new downloads: all files identical.
+- Published averages removed, then replaced by 99: both computed shares unchanged (13.475 and 13.999).
+- EU share from three size classes in 27 countries: 13.475 against 13.475.
+- Eurostat's country shares as saved on 7 May 2025, the day the authors read the table: 27 of 27 equal to today's.
+- Figure 3 against the drawing: 28 of 28 changes and 25 of 28 rates of 2021 within 0.05 points. Croatia, Latvia and Slovenia are drawn near the
+  table's values of 2020 (4.5, 2.1 and 2.2), not those of 2021 (8.7, 3.7 and 11.7).
+- Figure 4, capital and non-capital regions: 24 of 24 values within 0.15 points when Bratislava is not counted as a capital region, 14 of 24 when it is.

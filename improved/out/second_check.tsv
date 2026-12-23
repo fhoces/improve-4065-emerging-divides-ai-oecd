@@ -1,0 +1,12 @@
+question	what	result	against	note
+1	EU and OECD 2024, every area that is not a member country removed	13.475 and 13.999	13.475 and 13.999	no change: only country shares and numbers of firms enter
+1	EU and OECD 2024, every area that is not a member country replaced by 99	13.475 and 13.999	13.475 and 13.999	no change: only country shares and numbers of firms enter
+2	EU 2024 from three size classes in 27 countries	13.475	13.475	81 shares and 81 numbers of firms
+3	countries whose 2024 share is the same as on 7 May 2025	27	27	table last updated 2025-04-08
+3	EU 2024 from the shares of 7 May 2025	13.475	13.475	
+4	Figure 3, changes 2023 to 2024 within 0.05 points	28	28	
+4	Figure 3, rates of 2021 within 0.05 points	25	28	others: HRV drawn at 4.52, table 2021 8.74, table 2020 4.53; LVA drawn at 2.15, table 2021 3.72, table 2020 2.14; SVN drawn at 2.15, table 2021 11.73, table 2020 2.17
+4	Figure 3, range of the drawn rates of 2021, EU countries	1.4 to 23.9	2 to 16	the text of pages 7 and 15
+4	Figure 3, range of the drawn rates of 2021, OECD countries	2.1 to 23.9	2 to 16	highest: Denmark; second highest: Finland, 15.8
+5	Figure 4, capital and non-capital regions within 0.15 points, Bratislava counted as a capital region (default)	14	24	largest gap 6.87
+5	Figure 4, capital and non-capital regions within 0.15 points, Bratislava counted as a non-capital region	24	24	largest gap 0.12

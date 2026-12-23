@@ -1,0 +1,169 @@
+rule	year	activity	size	computed	agency cell	agrees	countries
+EU27 rule	2021	all	GE10	7.647	7.65	yes	27
+EU27 rule	2021	all	10-49	6.121	6.12	yes	27
+EU27 rule	2021	all	50-249	12.550	12.55	yes	27
+EU27 rule	2021	all	GE250	28.414	28.41	yes	27
+EU27 rule	2023	all	GE10	8.057	8.06	yes	27
+EU27 rule	2023	all	10-49	6.409	6.41	yes	27
+EU27 rule	2023	all	50-249	13.073	13.07	yes	27
+EU27 rule	2023	all	GE250	30.478	30.48	yes	27
+EU27 rule	2024	all	GE10	13.475	13.48	yes	27
+EU27 rule	2024	all	10-49	11.206	11.21	yes	27
+EU27 rule	2024	all	50-249	20.970	20.97	yes	27
+EU27 rule	2024	all	GE250	41.166	41.17	yes	27
+EU27 rule	2025	all	GE10	19.948	19.95	yes	27
+EU27 rule	2025	all	10-49	17.000	17.0	yes	27
+EU27 rule	2025	all	50-249	30.356	30.36	yes	27
+EU27 rule	2025	all	GE250	55.028	55.03	yes	27
+OECD rule, archived table	2020	C	S_GE10	5.547756	5.547756	yes	31
+OECD rule, archived table	2020	F	S_GE10	3.302449	3.302449	yes	31
+OECD rule, archived table	2020	G46	S_GE10	5.270642	5.270642	yes	28
+OECD rule, archived table	2020	G47	S_GE10	6.023902	6.023902	yes	31
+OECD rule, archived table	2020	H	S_GE10	4.949910	4.949910	yes	31
+OECD rule, archived table	2020	I	S_GE10	4.255052	4.255052	yes	30
+OECD rule, archived table	2020	J	S_GE10	14.429875	14.429875	yes	32
+OECD rule, archived table	2020	L	S_GE10	4.959733	4.959733	yes	29
+OECD rule, archived table	2020	N	S_GE10	5.989460	5.989460	yes	32
+OECD rule, archived table	2020	_T	S10T49	4.734896	4.734896	yes	32
+OECD rule, archived table	2020	_T	S50T249	8.144580	8.144580	yes	32
+OECD rule, archived table	2020	_T	S_GE10	5.623319	5.623319	yes	32
+OECD rule, archived table	2020	_T	S_GE250	16.675992	16.675992	yes	32
+OECD rule, archived table	2021	C	S_GE10	7.246383	7.246383	yes	33
+OECD rule, archived table	2021	F	S_GE10	3.299030	3.299030	yes	32
+OECD rule, archived table	2021	G46	S_GE10	6.474721	6.474721	yes	30
+OECD rule, archived table	2021	G47	S_GE10	5.289767	5.289767	yes	32
+OECD rule, archived table	2021	H	S_GE10	5.640817	5.640817	yes	33
+OECD rule, archived table	2021	I	S_GE10	3.165184	3.165184	yes	33
+OECD rule, archived table	2021	J	S_GE10	24.415370	24.415370	yes	33
+OECD rule, archived table	2021	L	S_GE10	5.737979	5.737979	yes	31
+OECD rule, archived table	2021	M	S_GE10	12.907981	12.907981	yes	32
+OECD rule, archived table	2021	N	S_GE10	7.474474	7.474474	yes	33
+OECD rule, archived table	2021	_T	S10T49	5.763151	5.763151	yes	33
+OECD rule, archived table	2021	_T	S50T249	11.652382	11.652382	yes	33
+OECD rule, archived table	2021	_T	S_GE10	7.260975	7.260975	yes	33
+OECD rule, archived table	2021	_T	S_GE250	26.899514	26.899514	yes	33
+OECD rule, archived table	2022	C	S_GE10	8.207371	8.207371	yes	34
+OECD rule, archived table	2022	F	S_GE10	4.037386	4.037386	yes	32
+OECD rule, archived table	2022	G46	S_GE10	7.546637	7.546637	yes	30
+OECD rule, archived table	2022	G47	S_GE10	5.643692	5.643692	yes	32
+OECD rule, archived table	2022	H	S_GE10	6.162345	6.162345	yes	33
+OECD rule, archived table	2022	I	S_GE10	3.939800	3.939800	yes	33
+OECD rule, archived table	2022	J	S_GE10	25.672974	25.672974	yes	33
+OECD rule, archived table	2022	L	S_GE10	8.530487	8.530487	yes	31
+OECD rule, archived table	2022	M	S_GE10	14.269644	14.269644	yes	32
+OECD rule, archived table	2022	N	S_GE10	8.036634	8.036634	yes	33
+OECD rule, archived table	2022	_T	S10T49	6.624413	6.624413	yes	34
+OECD rule, archived table	2022	_T	S50T249	12.158601	12.158601	yes	34
+OECD rule, archived table	2022	_T	S_GE10	8.062156	8.062156	yes	34
+OECD rule, archived table	2022	_T	S_GE250	27.278125	27.278125	yes	34
+OECD rule, archived table	2023	C	S_GE10	8.007292	8.007292	yes	34
+OECD rule, archived table	2023	F	S_GE10	4.200609	4.200609	yes	32
+OECD rule, archived table	2023	G46	S_GE10	8.635537	8.635537	yes	30
+OECD rule, archived table	2023	G47	S_GE10	6.036901	6.036901	yes	32
+OECD rule, archived table	2023	H	S_GE10	6.539272	6.539272	yes	33
+OECD rule, archived table	2023	I	S_GE10	4.814945	4.814945	yes	33
+OECD rule, archived table	2023	J	S_GE10	28.097373	28.097373	yes	33
+OECD rule, archived table	2023	L	S_GE10	8.872812	8.872812	yes	31
+OECD rule, archived table	2023	M	S_GE10	15.002672	15.002672	yes	32
+OECD rule, archived table	2023	N	S_GE10	8.588687	8.588687	yes	33
+OECD rule, archived table	2023	_T	S10T49	6.918957	6.918957	yes	34
+OECD rule, archived table	2023	_T	S50T249	13.201685	13.201685	yes	34
+OECD rule, archived table	2023	_T	S_GE10	8.535173	8.535173	yes	34
+OECD rule, archived table	2023	_T	S_GE250	29.856718	29.856718	yes	34
+OECD rule, archived table	2024	C	S_GE10	12.384133	12.384133	yes	31
+OECD rule, archived table	2024	F	S_GE10	7.241396	7.241396	yes	30
+OECD rule, archived table	2024	G46	S_GE10	14.914400	14.914400	yes	27
+OECD rule, archived table	2024	G47	S_GE10	11.601555	11.601555	yes	29
+OECD rule, archived table	2024	H	S_GE10	9.196738	9.196738	yes	30
+OECD rule, archived table	2024	I	S_GE10	7.841711	7.841711	yes	30
+OECD rule, archived table	2024	J	S_GE10	44.455915	44.455915	yes	30
+OECD rule, archived table	2024	L	S_GE10	13.340411	13.340411	yes	29
+OECD rule, archived table	2024	M	S_GE10	25.890827	25.890827	yes	30
+OECD rule, archived table	2024	N	S_GE10	15.016015	15.016015	yes	30
+OECD rule, archived table	2024	_T	S10T49	11.919242	11.919242	yes	31
+OECD rule, archived table	2024	_T	S50T249	20.443832	20.443832	yes	31
+OECD rule, archived table	2024	_T	S_GE10	13.999003	13.999003	yes	31
+OECD rule, archived table	2024	_T	S_GE250	40.005096	40.005096	yes	31
+OECD rule, table of today	2020	C	S_GE10	5.547756	5.547756	yes	31
+OECD rule, table of today	2020	F	S_GE10	3.302448	3.302448	yes	31
+OECD rule, table of today	2020	G46	S_GE10	5.270643	5.270643	yes	28
+OECD rule, table of today	2020	G47	S_GE10	6.023902	6.023902	yes	31
+OECD rule, table of today	2020	H	S_GE10	4.949910	4.949910	yes	31
+OECD rule, table of today	2020	I	S_GE10	4.255052	4.255052	yes	30
+OECD rule, table of today	2020	J	S_GE10	14.429877	14.429877	yes	32
+OECD rule, table of today	2020	L	S_GE10	4.959731	4.959731	yes	29
+OECD rule, table of today	2020	N	S_GE10	5.989461	5.989461	yes	32
+OECD rule, table of today	2020	_T	S10T49	4.735059	4.735059	yes	32
+OECD rule, table of today	2020	_T	S50T249	8.146942	8.146942	yes	32
+OECD rule, table of today	2020	_T	S_GE10	5.624640	5.624640	yes	32
+OECD rule, table of today	2020	_T	S_GE250	16.685247	16.685247	yes	32
+OECD rule, table of today	2021	C	S_GE10	7.243179	7.243179	yes	33
+OECD rule, table of today	2021	F	S_GE10	3.390327	3.390327	yes	32
+OECD rule, table of today	2021	G46	S_GE10	6.148945	6.148945	yes	30
+OECD rule, table of today	2021	G47	S_GE10	5.246971	5.246971	yes	32
+OECD rule, table of today	2021	H	S_GE10	5.526662	5.526662	yes	33
+OECD rule, table of today	2021	I	S_GE10	2.982386	2.982386	yes	33
+OECD rule, table of today	2021	J	S_GE10	24.040106	24.040106	yes	33
+OECD rule, table of today	2021	L	S_GE10	5.838300	5.838300	yes	30
+OECD rule, table of today	2021	M	S_GE10	12.780031	12.780031	yes	32
+OECD rule, table of today	2021	N	S_GE10	7.163642	7.163642	yes	33
+OECD rule, table of today	2021	_T	S10T49	5.764392	5.764392	yes	33
+OECD rule, table of today	2021	_T	S50T249	11.652672	11.652672	yes	33
+OECD rule, table of today	2021	_T	S_GE10	7.263013	7.263013	yes	33
+OECD rule, table of today	2021	_T	S_GE250	26.912960	26.912960	yes	33
+OECD rule, table of today	2022	C	S_GE10	8.204261	8.204261	yes	34
+OECD rule, table of today	2022	F	S_GE10	4.128684	4.128684	yes	32
+OECD rule, table of today	2022	G46	S_GE10	7.220861	7.220861	yes	30
+OECD rule, table of today	2022	G47	S_GE10	5.600896	5.600896	yes	32
+OECD rule, table of today	2022	H	S_GE10	6.048190	6.048190	yes	33
+OECD rule, table of today	2022	I	S_GE10	3.757002	3.757002	yes	33
+OECD rule, table of today	2022	J	S_GE10	25.297710	25.297710	yes	33
+OECD rule, table of today	2022	L	S_GE10	8.723891	8.723891	yes	30
+OECD rule, table of today	2022	M	S_GE10	14.141693	14.141693	yes	32
+OECD rule, table of today	2022	N	S_GE10	7.725802	7.725802	yes	33
+OECD rule, table of today	2022	_T	S10T49	6.625617	6.625617	yes	34
+OECD rule, table of today	2022	_T	S50T249	12.158882	12.158882	yes	34
+OECD rule, table of today	2022	_T	S_GE10	8.064135	8.064135	yes	34
+OECD rule, table of today	2022	_T	S_GE250	27.291176	27.291176	yes	34
+OECD rule, table of today	2023	C	S_GE10	8.207518	8.207518	yes	33
+OECD rule, table of today	2023	F	S_GE10	4.250359	4.250359	yes	31
+OECD rule, table of today	2023	G46	S_GE10	8.693714	8.693714	yes	29
+OECD rule, table of today	2023	G47	S_GE10	6.297007	6.297007	yes	31
+OECD rule, table of today	2023	H	S_GE10	6.475215	6.475215	yes	32
+OECD rule, table of today	2023	I	S_GE10	4.710378	4.710378	yes	32
+OECD rule, table of today	2023	J	S_GE10	28.654888	28.654888	yes	32
+OECD rule, table of today	2023	L	S_GE10	9.348750	9.348750	yes	30
+OECD rule, table of today	2023	M	S_GE10	15.700041	15.700041	yes	31
+OECD rule, table of today	2023	N	S_GE10	8.668340	8.668340	yes	32
+OECD rule, table of today	2023	_T	S10T49	7.054247	7.054247	yes	34
+OECD rule, table of today	2023	_T	S50T249	13.575361	13.575361	yes	34
+OECD rule, table of today	2023	_T	S_GE10	8.734646	8.734646	yes	34
+OECD rule, table of today	2023	_T	S_GE250	30.435072	30.435072	yes	34
+OECD rule, table of today	2024	C	S_GE10	13.106200	13.106200	yes	30
+OECD rule, table of today	2024	F	S_GE10	6.839249	6.839249	yes	29
+OECD rule, table of today	2024	G46	S_GE10	15.304612	15.304612	yes	26
+OECD rule, table of today	2024	G47	S_GE10	12.058978	12.058978	yes	28
+OECD rule, table of today	2024	H	S_GE10	9.482130	9.482130	yes	29
+OECD rule, table of today	2024	I	S_GE10	7.727399	7.727399	yes	29
+OECD rule, table of today	2024	J	S_GE10	45.763437	45.763437	yes	29
+OECD rule, table of today	2024	L	S_GE10	13.893466	13.893466	yes	28
+OECD rule, table of today	2024	M	S_GE10	27.040252	27.040252	yes	29
+OECD rule, table of today	2024	N	S_GE10	14.835840	14.835840	yes	29
+OECD rule, table of today	2024	_T	S10T49	12.146693	12.146693	yes	31
+OECD rule, table of today	2024	_T	S50T249	20.768882	20.768882	yes	31
+OECD rule, table of today	2024	_T	S_GE10	14.278848	14.278848	yes	31
+OECD rule, table of today	2024	_T	S_GE250	40.699589	40.699589	yes	31
+OECD rule, table of today	2025	C	S_GE10	19.459475	19.459475	yes	29
+OECD rule, table of today	2025	F	S_GE10	11.214397	11.214397	yes	29
+OECD rule, table of today	2025	G46	S_GE10	23.167297	23.167297	yes	27
+OECD rule, table of today	2025	G47	S_GE10	16.049371	16.049371	yes	28
+OECD rule, table of today	2025	H	S_GE10	12.986119	12.986119	yes	29
+OECD rule, table of today	2025	I	S_GE10	12.625206	12.625206	yes	29
+OECD rule, table of today	2025	J	S_GE10	57.511385	57.511385	yes	29
+OECD rule, table of today	2025	L	S_GE10	20.110952	20.110952	yes	28
+OECD rule, table of today	2025	M	S_GE10	36.902990	36.902990	yes	29
+OECD rule, table of today	2025	N	S_GE10	19.844660	19.844660	yes	29
+OECD rule, table of today	2025	_T	S10T49	17.498780	17.498780	yes	30
+OECD rule, table of today	2025	_T	S50T249	29.510965	29.510965	yes	30
+OECD rule, table of today	2025	_T	S_GE10	20.301071	20.301071	yes	30
+OECD rule, table of today	2025	_T	S_GE250	52.084755	52.084755	yes	30

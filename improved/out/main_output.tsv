@@ -1,0 +1,11 @@
+output	kind	paper	value	difference	within 4 percent	rounds to the paper	countries	how
+EU27 2024	computed	13.5	13.475	-0.2%	yes	yes	27	country shares (Eurostat isoc_eb_ai) weighted by the number of firms of the same survey year
+EU27 2024	looked up	13.5	13.480	-0.1%	yes	yes		cell of Eurostat isoc_eb_ai
+EU27 2024	contrast	13.5	14.279	+5.8%	no	no	27	plain mean of the 27 countries, no counts: not the rule, shows that the weights matter
+EU27 2023	computed	8	8.057	+0.7%	yes	yes	27	as for 2024
+OECD 2024	computed	13.9	13.999	+0.7%	yes	no	31	OECD rule on the table archived 16 July 2025, all its values
+OECD 2024	computed	13.9	13.925	+0.2%	yes	yes	31	same, with Korea at 2022, the year the paper uses for Korea (Figure 2 and executive summary)
+OECD 2024	computed	13.9	14.279	+2.7%	yes	no	31	OECD rule on the table as served today (Korea 2024 and Japan 2023 were added since)
+OECD 2024	looked up	13.9	13.999	+0.7%	yes	no		cell of the OECD table archived 16 July 2025
+OECD 2024	looked up	13.9	14.279	+2.7%	yes	no		cell of the OECD table as served today
+OECD 2024	contrast	13.9	15.177	+9.2%	no	no	24	plain mean of the members with a 2024 value only: not the rule
