@@ -5,8 +5,8 @@
 | Study | Emerging Divides in the Transition to Artificial Intelligence |
 | Authors | Sandrine Kergroach and Julien Héritier, 2025 |
 | Version used | OECD Regional Development Papers No. 147 (June 2025), https://doi.org/10.1787/7376c776-en. Page numbers below are those of the PDF file (the printed number plus one) |
-| Census score before | 3 of 7: code and data not published; the paper tabulates public statistics of Eurostat and the OECD |
-| Census score after | 7 of 7: our code computes both main numbers from public tables, within 4 percent; marks "our code" and "country shares as published by the agencies" |
+| Census score before | 2 of 6: code and data not published; the paper tabulates public statistics of Eurostat and the OECD |
+| Census score after | 6 of 6: our code computes both main numbers from public tables, within 4 percent; marks "our code" and "country shares as published by the agencies" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 5.22 dollars at API list prices: 2.69 for the searches, the code and its checks and 2.53 for the second check and this repository |
