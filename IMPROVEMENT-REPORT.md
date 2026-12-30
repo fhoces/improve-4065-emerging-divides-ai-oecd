@@ -124,3 +124,7 @@ Python 3.11, numpy 1.26, openpyxl 3.1. From the folder `improved/`, about one mi
 - `improved/out/`: results, choices and the list of checks.
 - `improved/checks/`: the averaging rules against the agencies' cells, readings of the figures, comparisons with the drawings.
 - `improved/inputs/SOURCES.tsv`: address, date, version and sha256 of each input.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
